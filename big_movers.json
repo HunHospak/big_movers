@@ -1,12 +1,49 @@
 {
   "service": "big_movers",
   "schema_version": "1.0",
-  "generated_at": "2026-11-28T03:26:58+00:00",
+  "generated_at": "2026-12-01T10:05:55+00:00",
   "status": "active",
   "ttl_hours": 30,
   "data": {
-    "as_of": "2026-11-28",
-    "count": 0,
-    "movers": []
+    "as_of": "2026-12-01",
+    "count": 4,
+    "movers": [
+      {
+        "ticker": "NET",
+        "name": "NET",
+        "move_pct": 11.78,
+        "last": 331.75,
+        "market_cap": 118896630596.25,
+        "reason": "Announces Results for the Third Quarter and First Nine Months of 2026",
+        "reason_url": "https://biztoc.com/x/2803a5e78a0276c8"
+      },
+      {
+        "ticker": "STX",
+        "name": "STX",
+        "move_pct": 10.58,
+        "last": 563.59,
+        "market_cap": 129378351586.28119,
+        "reason": "Stacks lets institutions earn yield on Bitcoin without moving it off layer 1",
+        "reason_url": "https://cryptobriefing.com/stacks-institutions-stake-bitcoin-layer-1/"
+      },
+      {
+        "ticker": "PANW",
+        "name": "PANW",
+        "move_pct": 10.14,
+        "last": 403.96,
+        "market_cap": 331651152984.61914,
+        "reason": "Show HN: Daily open job postings for 925 US stocks, from their own career sites",
+        "reason_url": "https://glitchbound-jobs.pages.dev/hiring-trends/"
+      },
+      {
+        "ticker": "WDC",
+        "name": "WDC",
+        "move_pct": 10.11,
+        "last": 321.63,
+        "market_cap": 120393594836.22034,
+        "reason": "Mayor pushes for public consultation on Waipu road after outcry",
+        "reason_url": "https://www.nzherald.co.nz/northern-advocate/news/mayor-pushes-for-public-consultation-on-waipu-road-after-outcry/UJH34TIZEZBRXLNKDOWCMJMH5A/"
+      }
+    ]
   }
 }
