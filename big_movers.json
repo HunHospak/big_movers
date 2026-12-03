@@ -1,12 +1,58 @@
 {
   "service": "big_movers",
   "schema_version": "1.0",
-  "generated_at": "2026-12-02T16:58:08+00:00",
+  "generated_at": "2026-12-03T21:07:22+00:00",
   "status": "active",
   "ttl_hours": 30,
   "data": {
-    "as_of": "2026-12-02",
-    "count": 0,
-    "movers": []
+    "as_of": "2026-12-03",
+    "count": 5,
+    "movers": [
+      {
+        "ticker": "MSTR",
+        "name": "MSTR",
+        "move_pct": -15.49,
+        "last": 70.96,
+        "market_cap": 30208592600.088127,
+        "reason": "Bitcoin's bear market is now the longest ever \u2014 and by far the shallowest",
+        "reason_url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_5b13a948-195c-427e-b1c2-b877ea266b95"
+      },
+      {
+        "ticker": "ZS",
+        "name": "ZS",
+        "move_pct": 14.27,
+        "last": 302.75,
+        "market_cap": 49689879760.5,
+        "reason": "Stevie Wonder Receives Student-Led Tribute At Howard University",
+        "reason_url": "https://www.huffpost.com/entry/stevie-wonder-howard-university-tribute_n_6b0d9e47e4b094408825a73e"
+      },
+      {
+        "ticker": "PANW",
+        "name": "PANW",
+        "move_pct": 14.17,
+        "last": 461.91,
+        "market_cap": 379228113006.5918,
+        "reason": "Cybersecurity Stocks Benefit From A Surge In AI Hacks",
+        "reason_url": "https://realinvestmentadvice.com/resources/blog/cybersecurity-stocks-benefit-from-a-surge-in-ai-hacks/"
+      },
+      {
+        "ticker": "CRWD",
+        "name": "CRWD",
+        "move_pct": 13.53,
+        "last": 271.62,
+        "market_cap": 279930622001.8104,
+        "reason": "Cybersecurity Stocks Benefit From A Surge In AI Hacks",
+        "reason_url": "https://realinvestmentadvice.com/resources/blog/cybersecurity-stocks-benefit-from-a-surge-in-ai-hacks/"
+      },
+      {
+        "ticker": "NET",
+        "name": "NET",
+        "move_pct": 13.24,
+        "last": 373.66,
+        "market_cap": 133916851315.77164,
+        "reason": "Aerie Continues to Drive American Eagle Outfitters in\u00a0Q3",
+        "reason_url": "https://wwd.com/business-news/financial/american-eagle-outfitters-aeo-q3-2026-earnings-sales-1239475291/"
+      }
+    ]
   }
 }
