@@ -1,11 +1,11 @@
 {
   "service": "big_movers",
   "schema_version": "1.0",
-  "generated_at": "2026-12-03T21:07:22+00:00",
+  "generated_at": "2026-12-04T10:45:40+00:00",
   "status": "active",
   "ttl_hours": 30,
   "data": {
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "count": 5,
     "movers": [
       {
@@ -23,8 +23,8 @@
         "move_pct": 14.27,
         "last": 302.75,
         "market_cap": 49689879760.5,
-        "reason": "Stevie Wonder Receives Student-Led Tribute At Howard University",
-        "reason_url": "https://www.huffpost.com/entry/stevie-wonder-howard-university-tribute_n_6b0d9e47e4b094408825a73e"
+        "reason": "ADVENTCAzT 2026 \u2013 05 \u2013 Thursday in the 1st Week of Advent",
+        "reason_url": "https://wdtprs.com/2026/12/adventcazt-2026-05-thursday-in-the-1st-week-of-advent/"
       },
       {
         "ticker": "PANW",
@@ -41,17 +41,17 @@
         "move_pct": 13.53,
         "last": 271.62,
         "market_cap": 279930622001.8104,
-        "reason": "Cybersecurity Stocks Benefit From A Surge In AI Hacks",
-        "reason_url": "https://realinvestmentadvice.com/resources/blog/cybersecurity-stocks-benefit-from-a-surge-in-ai-hacks/"
+        "reason": "Cathie Wood\u2019s ARK Invest Sells Fintech Stock That Is Up 21% This Quarter, Trims NVDA, CRWD, PLTR Stakes",
+        "reason_url": "https://biztoc.com/x/2e59507ae595918e"
       },
       {
         "ticker": "NET",
         "name": "NET",
-        "move_pct": 13.24,
-        "last": 373.66,
-        "market_cap": 133916851315.77164,
-        "reason": "Aerie Continues to Drive American Eagle Outfitters in\u00a0Q3",
-        "reason_url": "https://wwd.com/business-news/financial/american-eagle-outfitters-aeo-q3-2026-earnings-sales-1239475291/"
+        "move_pct": 13.23,
+        "last": 373.65,
+        "market_cap": 133913263893.29727,
+        "reason": "There\u2019s no place like Rome! Inside Chanel\u2019s M\u00e9tiers d'art 2027 show",
+        "reason_url": "https://www.dazeddigital.com/fashion/article/71461/1/there-s-no-place-like-rome-inside-chanel-s-metiers-dart-2027-show"
       }
     ]
   }
