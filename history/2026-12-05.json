@@ -1,0 +1,22 @@
+{
+  "service": "big_movers",
+  "schema_version": "1.0",
+  "generated_at": "2026-12-05T02:59:59+00:00",
+  "status": "active",
+  "ttl_hours": 30,
+  "data": {
+    "as_of": "2026-12-05",
+    "count": 1,
+    "movers": [
+      {
+        "ticker": "ARM",
+        "name": "ARM",
+        "move_pct": -10.15,
+        "last": 161.39,
+        "market_cap": 172687299346.92383,
+        "reason": "He threw 51 touchdowns this fall. Graham-Kapowsin\u2019s star QB makes college decision",
+        "reason_url": "https://www.thenewstribune.com/sports/high-school/article318387992.html"
+      }
+    ]
+  }
+}

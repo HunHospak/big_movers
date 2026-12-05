@@ -1,57 +1,21 @@
 {
   "service": "big_movers",
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T10:45:40+00:00",
+  "generated_at": "2026-12-05T02:59:59+00:00",
   "status": "active",
   "ttl_hours": 30,
   "data": {
-    "as_of": "2026-12-04",
-    "count": 5,
+    "as_of": "2026-12-05",
+    "count": 1,
     "movers": [
       {
-        "ticker": "MSTR",
-        "name": "MSTR",
-        "move_pct": -15.49,
-        "last": 70.96,
-        "market_cap": 30208592600.088127,
-        "reason": "Bitcoin's bear market is now the longest ever \u2014 and by far the shallowest",
-        "reason_url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_5b13a948-195c-427e-b1c2-b877ea266b95"
-      },
-      {
-        "ticker": "ZS",
-        "name": "ZS",
-        "move_pct": 14.27,
-        "last": 302.75,
-        "market_cap": 49689879760.5,
-        "reason": "ADVENTCAzT 2026 \u2013 05 \u2013 Thursday in the 1st Week of Advent",
-        "reason_url": "https://wdtprs.com/2026/12/adventcazt-2026-05-thursday-in-the-1st-week-of-advent/"
-      },
-      {
-        "ticker": "PANW",
-        "name": "PANW",
-        "move_pct": 14.17,
-        "last": 461.91,
-        "market_cap": 379228113006.5918,
-        "reason": "Cybersecurity Stocks Benefit From A Surge In AI Hacks",
-        "reason_url": "https://realinvestmentadvice.com/resources/blog/cybersecurity-stocks-benefit-from-a-surge-in-ai-hacks/"
-      },
-      {
-        "ticker": "CRWD",
-        "name": "CRWD",
-        "move_pct": 13.53,
-        "last": 271.62,
-        "market_cap": 279930622001.8104,
-        "reason": "Cathie Wood\u2019s ARK Invest Sells Fintech Stock That Is Up 21% This Quarter, Trims NVDA, CRWD, PLTR Stakes",
-        "reason_url": "https://biztoc.com/x/2e59507ae595918e"
-      },
-      {
-        "ticker": "NET",
-        "name": "NET",
-        "move_pct": 13.23,
-        "last": 373.65,
-        "market_cap": 133913263893.29727,
-        "reason": "There\u2019s no place like Rome! Inside Chanel\u2019s M\u00e9tiers d'art 2027 show",
-        "reason_url": "https://www.dazeddigital.com/fashion/article/71461/1/there-s-no-place-like-rome-inside-chanel-s-metiers-dart-2027-show"
+        "ticker": "ARM",
+        "name": "ARM",
+        "move_pct": -10.15,
+        "last": 161.39,
+        "market_cap": 172687299346.92383,
+        "reason": "He threw 51 touchdowns this fall. Graham-Kapowsin\u2019s star QB makes college decision",
+        "reason_url": "https://www.thenewstribune.com/sports/high-school/article318387992.html"
       }
     ]
   }
