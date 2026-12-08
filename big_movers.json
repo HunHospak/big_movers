@@ -1,21 +1,21 @@
 {
   "service": "big_movers",
   "schema_version": "1.0",
-  "generated_at": "2026-12-05T02:59:59+00:00",
+  "generated_at": "2026-12-08T07:13:26+00:00",
   "status": "active",
   "ttl_hours": 30,
   "data": {
-    "as_of": "2026-12-05",
+    "as_of": "2026-12-08",
     "count": 1,
     "movers": [
       {
-        "ticker": "ARM",
-        "name": "ARM",
-        "move_pct": -10.15,
-        "last": 161.39,
-        "market_cap": 172687299346.92383,
-        "reason": "He threw 51 touchdowns this fall. Graham-Kapowsin\u2019s star QB makes college decision",
-        "reason_url": "https://www.thenewstribune.com/sports/high-school/article318387992.html"
+        "ticker": "TSLA",
+        "name": "TSLA",
+        "move_pct": -10.36,
+        "last": 368.12,
+        "market_cap": 1455089235780.944,
+        "reason": "This Week in TSLA: Elon Musk's Cybercab Bets, Chip Trouble and a European Sales Rebound",
+        "reason_url": "https://biztoc.com/x/4b67a32082937c54"
       }
     ]
   }
