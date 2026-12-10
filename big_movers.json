@@ -1,12 +1,22 @@
 {
   "service": "big_movers",
   "schema_version": "1.0",
-  "generated_at": "2026-12-09T06:00:50+00:00",
+  "generated_at": "2026-12-10T09:53:47+00:00",
   "status": "active",
   "ttl_hours": 30,
   "data": {
-    "as_of": "2026-12-09",
-    "count": 0,
-    "movers": []
+    "as_of": "2026-12-10",
+    "count": 1,
+    "movers": [
+      {
+        "ticker": "MU",
+        "name": "MU",
+        "move_pct": 11.11,
+        "last": 739.08,
+        "market_cap": 838807271447.8901,
+        "reason": "\u0110eo th\u1eed Sony MDR-3R USB-C: M\u1ed9t chi\u1ebfc tai nghe phong c\u00e1ch retro m\u00e0 m\u00ecnh th\u00edch",
+        "reason_url": "https://tinhte.vn/thread/deo-thu-sony-mdr-3r-usb-c-mot-chiec-tai-nghe-phong-cach-retro-ma-minh-thich.4199315/"
+      }
+    ]
   }
 }
