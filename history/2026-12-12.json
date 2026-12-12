@@ -1,0 +1,22 @@
+{
+  "service": "big_movers",
+  "schema_version": "1.0",
+  "generated_at": "2026-12-12T11:22:35+00:00",
+  "status": "active",
+  "ttl_hours": 30,
+  "data": {
+    "as_of": "2026-12-12",
+    "count": 1,
+    "movers": [
+      {
+        "ticker": "SHOP",
+        "name": "SHOP",
+        "move_pct": 10.31,
+        "last": 161.28,
+        "market_cap": 207490268524.89856,
+        "reason": "Nike Serves Up a Bowl of 3D-Printed Oatmeal",
+        "reason_url": "https://www.highsnobiety.com/p/nike-air-max-1000-oat/"
+      }
+    ]
+  }
+}
