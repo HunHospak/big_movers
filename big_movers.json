@@ -1,12 +1,22 @@
 {
   "service": "big_movers",
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T09:34:49+00:00",
+  "generated_at": "2026-12-17T01:53:08+00:00",
   "status": "active",
   "ttl_hours": 30,
   "data": {
-    "as_of": "2026-12-16",
-    "count": 0,
-    "movers": []
+    "as_of": "2026-12-17",
+    "count": 1,
+    "movers": [
+      {
+        "ticker": "NET",
+        "name": "NET",
+        "move_pct": 10.27,
+        "last": 343.54,
+        "market_cap": 124903284790.05,
+        "reason": "Mid-Major Madness Reacts Survey:\u00a0Will High Point beat LSU?",
+        "reason_url": "https://www.midmajormadness.com/big-south-conference/38892/mid-major-madness-reacts-survey-will-high-point-beat-lsu"
+      }
+    ]
   }
 }
