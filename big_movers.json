@@ -1,67 +1,12 @@
 {
   "service": "big_movers",
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T00:54:46+00:00",
+  "generated_at": "2026-12-19T00:49:55+00:00",
   "status": "active",
   "ttl_hours": 30,
   "data": {
-    "as_of": "2026-12-18",
-    "count": 6,
-    "movers": [
-      {
-        "ticker": "ARM",
-        "name": "ARM",
-        "move_pct": 12.77,
-        "last": 192.6,
-        "market_cap": 206082006530.76172,
-        "reason": "SP Group\u2019s arm raises Rs 3,565 crore through NCDs",
-        "reason_url": "https://m.economictimes.com/markets/bonds/sp-groups-arm-raises-rs-3565-crore-through-ncds/articleshow/136805844.cms"
-      },
-      {
-        "ticker": "NVDA",
-        "name": "NVDA",
-        "move_pct": 11.75,
-        "last": 137.77,
-        "market_cap": 3306480102539.0625,
-        "reason": "Nvidia's secret weapon, ASML, is suddenly in trouble",
-        "reason_url": "https://biztoc.com/x/28023dd80f36221a"
-      },
-      {
-        "ticker": "AMD",
-        "name": "AMD",
-        "move_pct": 11.6,
-        "last": 507.18,
-        "market_cap": 839416145192.0776,
-        "reason": "Ultra-compact Lenovo mini PC launches with 80 GB system RAM and powerful dNPU",
-        "reason_url": "https://www.notebookcheck.net/Ultra-compact-Lenovo-mini-PC-launches-with-80-GB-system-RAM-and-powerful-dNPU.1480034.0.html"
-      },
-      {
-        "ticker": "STX",
-        "name": "STX",
-        "move_pct": 11.14,
-        "last": 630.78,
-        "market_cap": 144802563060.4431,
-        "reason": "Prediction: Seagate Could Be a Quiet Winner From the AI Data Boom",
-        "reason_url": "https://biztoc.com/x/f8e5126babda2f68"
-      },
-      {
-        "ticker": "MRVL",
-        "name": "MRVL",
-        "move_pct": 11.02,
-        "last": 176.685,
-        "market_cap": 159012610732.7881,
-        "reason": "Marvell Is Up 79% This Year, Including 3% Today. Can MRVL Stock Hit $200 Before the End of 2027?",
-        "reason_url": "https://biztoc.com/x/ae0e033e786bb108"
-      },
-      {
-        "ticker": "SMCI",
-        "name": "SMCI",
-        "move_pct": 10.42,
-        "last": 25.44,
-        "market_cap": 16770744568.545397,
-        "reason": "Nvidia CEO Jensen Huang admitted to more affairs during House Intelligence hearing",
-        "reason_url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-admitted-to-additional-affairs-during-house-intelligence-hearing-report-125015105.html"
-      }
-    ]
+    "as_of": "2026-12-19",
+    "count": 0,
+    "movers": []
   }
 }
