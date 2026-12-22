@@ -1,0 +1,22 @@
+{
+  "service": "big_movers",
+  "schema_version": "1.0",
+  "generated_at": "2026-12-22T02:49:56+00:00",
+  "status": "active",
+  "ttl_hours": 30,
+  "data": {
+    "as_of": "2026-12-22",
+    "count": 1,
+    "movers": [
+      {
+        "ticker": "RIVN",
+        "name": "RIVN",
+        "move_pct": 10.26,
+        "last": 13.86,
+        "market_cap": 20511301198.19944,
+        "reason": "Rivian Rises 6% as Stifel Stands by Its $22 Target, Days After the Stock Fell on Its Robotaxi Reveal With Uber",
+        "reason_url": "https://biztoc.com/x/52c3cf202e58fc1b"
+      }
+    ]
+  }
+}
