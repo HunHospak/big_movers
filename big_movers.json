@@ -1,11 +1,11 @@
 {
   "service": "big_movers",
   "schema_version": "1.0",
-  "generated_at": "2026-12-22T02:49:56+00:00",
+  "generated_at": "2026-12-23T01:36:08+00:00",
   "status": "active",
   "ttl_hours": 30,
   "data": {
-    "as_of": "2026-12-22",
+    "as_of": "2026-12-23",
     "count": 1,
     "movers": [
       {
@@ -13,9 +13,9 @@
         "name": "RIVN",
         "move_pct": 10.26,
         "last": 13.86,
-        "market_cap": 20511301198.19944,
-        "reason": "Rivian Rises 6% as Stifel Stands by Its $22 Target, Days After the Stock Fell on Its Robotaxi Reveal With Uber",
-        "reason_url": "https://biztoc.com/x/52c3cf202e58fc1b"
+        "market_cap": 19445779539.72,
+        "reason": "Rivian Is Up 8% Today, Extending a Month-Long Rebound, but Still Down 31% This Year. What Will It Take to Get RIVN Stock Back to $17?",
+        "reason_url": "https://biztoc.com/x/81238970e4e2e143"
       }
     ]
   }
